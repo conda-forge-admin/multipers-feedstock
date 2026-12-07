@@ -8,6 +8,8 @@ package:
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: 5358e6cac741b86df080e52dabb972f6851620f8fe9e0cdfe1a952d661ee5b9d
+  patches:
+    - clang22-degree-bifiltration.patch
 
 build:
   script: |

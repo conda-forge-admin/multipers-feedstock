@@ -1,0 +1,43 @@
+--- a/ext/gudhi-devel/src/Multi_filtration/include/gudhi/Multi_filtration/Degree_bifiltration.h
++++ b/ext/gudhi-devel/src/Multi_filtration/include/gudhi/Multi_filtration/Degree_bifiltration.h
+@@ -270,4 +270,4 @@
+   std::int64_t get_generator_of_implicit_value(value_type val) const {
+-    if (detail::_is_nan(val) || val == T_m_inf<>) return null_value<std::int64_t>();
+-    if (val == T_inf<>) return T_inf<std::int64_t>;
++    if (detail::_is_nan(val) || val == T_m_inf<T>) return null_value<std::int64_t>();
++    if (val == T_inf<T>) return T_inf<std::int64_t>;
+
+@@ -331,3 +331,3 @@
+     } else {
+-      return Degree_bifiltration(numberOfParameters, T_inf<>);
++      return Degree_bifiltration(numberOfParameters, T_inf<T>);
+     }
+@@ -337,3 +337,3 @@
+   static Degree_bifiltration minus_inf(size_type numberOfParameters = 2) {
+-    return Degree_bifiltration(numberOfParameters, T_m_inf<>);
++    return Degree_bifiltration(numberOfParameters, T_m_inf<T>);
+   }
+@@ -349,3 +349,3 @@
+       for (const T &v : generators_) {
+-        if (v != T_inf<>) return false;
++        if (v != T_inf<T>) return false;
+       }
+@@ -358,5 +358,5 @@
+     if constexpr (Co) {
+-      return generators_.size() == 1 && generators_[0] == T_m_inf<>;
++      return generators_.size() == 1 && generators_[0] == T_m_inf<T>;
+     } else {
+-      return !generators_.empty() && generators_[0] == T_m_inf<>;
++      return !generators_.empty() && generators_[0] == T_m_inf<T>;
+     }
+@@ -369,7 +369,7 @@
+     if constexpr (Co) {
+-      return !generators_.empty() && (generators_.size() != 1 || generators_[0] != T_m_inf<>);
++      return !generators_.empty() && (generators_.size() != 1 || generators_[0] != T_m_inf<T>);
+     } else {
+-      if (generators_.empty() || generators_[0] == T_m_inf<>) return false;
++      if (generators_.empty() || generators_[0] == T_m_inf<T>) return false;
+       for (const T &v : generators_) {
+-        if (v != T_inf<>) return true;
++        if (v != T_inf<T>) return true;
+       }
