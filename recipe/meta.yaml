@@ -41,7 +41,7 @@ requirements:
     - m2-patch                               # [win]
   host:
     - python
-    - numpy >=2
+    - numpy
     - python-build
     - nanobind
     - scikit-build-core
@@ -61,7 +61,7 @@ requirements:
     - python
     - tbb
     - {{ pin_compatible('numpy') }}
-    - gudhi >=3.10
+    - gudhi >=3.13
     - tqdm
     - scipy
     - joblib
