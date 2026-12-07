@@ -15,7 +15,7 @@ cxx_compiler_version:
 gmp:
 - '6'
 libboost_devel:
-- '1.86'
+- '1.90'
 mpfr:
 - '4'
 numpy:
